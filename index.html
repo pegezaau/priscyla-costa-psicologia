@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dra. Priscyla Costa | Psicologia Clínica em Coimbra</title>
+<meta name="description" content="Dra. Priscyla Costa, psicóloga clínica e da saúde em Coimbra. Terapia cognitivo-comportamental, online e presencial. Aderente ao Cheque Cuida-te. Fale no WhatsApp.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FAF6EF;--cream2:#EFF3EC;--ink:#173A3C;--muted:#4E6B6C;--teal:#0E5A5E;--teal2:#093F42;--mint:#9FD8CB;--mintsoft:#DDF0E9;--line:#E3E7DC;--white:#FFFFFF}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--teal)}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.12}
+h1 em,h2 em{font-style:italic;color:var(--teal)}
+h2{font-size:clamp(28px,4vw,42px);letter-spacing:-.01em}
+.lead{font-size:18px;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--teal);color:#fff;font-weight:800;font-size:16px;padding:16px 26px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;transition:.2s}
+.btn:hover{background:var(--teal2)}
+.btn.ghost{background:transparent;color:var(--teal);border:2px solid var(--teal);padding:14px 24px}
+.btn.ghost:hover{background:var(--teal);color:#fff}
+.btn svg{width:20px;height:20px;flex:none}
+.micro{font-size:13px;color:var(--muted)}
+section{padding:84px 0}
+header{position:sticky;top:0;z-index:50;background:rgba(250,246,239,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:18px;max-width:1120px;margin:0 auto;padding-top:14px;padding-bottom:14px;padding-left:22px;padding-right:22px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.mono{width:44px;height:44px;flex:none;border-radius:12px;background:var(--teal);color:var(--cream);display:grid;place-items:center;font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:18px}
+.brand b{font-family:'Fraunces',Georgia,serif;font-size:19px;display:block;line-height:1.1}
+.brand span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
+nav{display:flex;gap:22px;margin-left:auto}
+nav a{font-size:14px;font-weight:700;color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--teal)}
+.hd .btn{padding:12px 20px;font-size:14px}
+.menu-btn{display:none;margin-left:auto;background:transparent;border:2px solid var(--teal);color:var(--teal);border-radius:999px;padding:10px 18px;font:inherit;font-size:14px;font-weight:800;cursor:pointer}
+.hero{padding:72px 0 64px;background:linear-gradient(180deg,var(--cream) 0%,var(--cream2) 100%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(38px,5.2vw,58px);margin:16px 0 18px;letter-spacing:-.015em}
+.hero .sub{font-size:20px;font-weight:800;line-height:1.4;margin-bottom:14px}
+.hero p{color:var(--muted);font-size:17px;max-width:56ch}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:26px 0 10px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.pill{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700;color:var(--muted)}
+.pill b{color:var(--teal)}
+.hero-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px 28px;box-shadow:0 18px 40px rgba(23,58,60,.08)}
+.hero-card .q{font-family:'Fraunces',Georgia,serif;font-size:24px;line-height:1.35;font-style:italic}
+.hero-card .who{margin-top:16px;font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.hero-card .rule{width:52px;height:3px;background:var(--mint);border-radius:2px;margin:20px 0}
+.hero-card p{color:var(--muted);font-size:15px}
+.quote-band{background:var(--teal);color:#fff;padding:44px 0}
+.quote-band .wrap{display:flex;gap:26px;align-items:center;flex-wrap:wrap}
+.quote-band blockquote{font-family:'Fraunces',Georgia,serif;font-size:clamp(21px,3vw,28px);font-style:italic;line-height:1.4;flex:1;min-width:280px}
+.quote-band cite{font-style:normal;font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--mint)}
+.dor{background:#fff}
+.dor .head{max-width:680px;margin-bottom:40px}
+.dor .head p{margin-top:12px}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cards4{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card{border:1px solid var(--line);border-radius:18px;padding:28px;background:var(--cream)}
+.card .n{font-family:'Fraunces',Georgia,serif;font-size:15px;color:var(--teal);font-weight:700}
+.card h3{font-size:21px;margin:10px 0 8px}
+.card p{font-size:15px;color:var(--muted)}
+.areas .head{max-width:680px;margin-bottom:36px}
+.areas .head p{margin-top:12px}
+.area{display:grid;grid-template-columns:64px 1fr;gap:18px;padding:26px 4px;border-top:1px solid var(--line);align-items:start}
+.area:last-of-type{border-bottom:1px solid var(--line)}
+.area .num{font-family:'Fraunces',Georgia,serif;font-size:30px;color:var(--teal);font-weight:600;line-height:1}
+.area h3{font-size:22px;margin-bottom:6px}
+.area p{color:var(--muted);font-size:15px;max-width:70ch}
+.alert{margin-top:28px;background:var(--teal);color:#fff;border-radius:18px;padding:26px 28px;display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.alert p{flex:1;min-width:260px;font-size:16px}
+.alert .btn{background:#fff;color:var(--teal)}
+.sobre{background:var(--cream2)}
+.sobre-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}
+.arch{border-radius:999px 999px 24px 24px;overflow:hidden;border:6px solid #fff;box-shadow:0 24px 50px rgba(23,58,60,.14);max-width:420px;margin:0 auto}
+.arch img{width:100%;height:auto}
+.sobre h2{margin:14px 0 18px}
+.sobre p{color:var(--muted);font-size:16px;margin-bottom:14px;max-width:62ch}
+.checks{list-style:none;margin:22px 0 28px;display:grid;gap:12px}
+.checks li{display:flex;gap:12px;align-items:flex-start;font-weight:700;font-size:15px}
+.checks svg{width:22px;height:22px;flex:none;margin-top:1px}
+.dif{background:#fff}
+.dif .head{max-width:680px;margin-bottom:40px}
+.dif .head p{margin-top:12px}
+.steps .head{max-width:680px;margin-bottom:40px}
+.steps .head p{margin-top:12px}
+.faq{background:var(--cream2)}
+.faq .head{max-width:680px;margin-bottom:36px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:16px;margin-bottom:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:800;font-size:16px;padding:20px 24px;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;color:var(--ink)}
+.faq-q .chev{transition:.25s;color:var(--teal);font-size:20px;line-height:1}
+.faq-item.open .chev{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 24px 22px;color:var(--muted);font-size:15px}
+.faq-item.open .faq-a{display:block}
+.contactos-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.contactos h2{margin:14px 0 16px}
+.cinfo{display:grid;gap:14px;margin-top:26px}
+.cinfo div{border:1px solid var(--line);background:#fff;border-radius:16px;padding:18px 22px}
+.cinfo b{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-bottom:4px}
+.cinfo span{font-size:16px;font-weight:700}
+.cinfo a{text-decoration:none}
+form{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px 28px;box-shadow:0 18px 40px rgba(23,58,60,.07)}
+form h3{font-size:24px;margin-bottom:8px}
+form p{color:var(--muted);font-size:15px;margin-bottom:20px}
+label{display:block;font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:16px 0 6px}
+input,select{width:100%;font:inherit;font-size:16px;padding:14px 16px;border:1.5px solid var(--line);border-radius:12px;background:var(--cream);color:var(--ink)}
+input:focus,select:focus{outline:2px solid var(--mint);border-color:var(--teal)}
+form .btn{width:100%;justify-content:center;margin-top:24px}
+.final{background:var(--teal);color:#fff;text-align:center}
+.final h2{color:#fff}
+.final h2 em{color:var(--mint)}
+.final p{color:var(--mintsoft);max-width:56ch;margin:16px auto 30px;font-size:17px}
+.final .btn{background:#fff;color:var(--teal)}
+footer{background:var(--teal2);color:var(--mintsoft);padding:36px 0;font-size:14px}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+footer b{color:#fff;font-family:'Fraunces',Georgia,serif;font-size:17px}
+.float-wa{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 28px rgba(0,0,0,.25)}
+.float-wa svg{width:30px;height:30px}
+@media(max-width:900px){
+.hero-grid,.sobre-grid,.contactos-grid{grid-template-columns:1fr;gap:40px}
+.cards3{grid-template-columns:1fr}
+.cards4{grid-template-columns:1fr}
+nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--cream);flex-direction:column;padding:18px 22px;border-bottom:1px solid var(--line);gap:16px}
+nav.open{display:flex}
+.menu-btn{display:block}
+.hd .btn{display:none}
+.brand b{font-size:16px;white-space:normal}
+section{padding:60px 0}
+.hero{padding:48px 0 52px}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="hd">
+<a class="brand" href="#inicio"><span class="mono">PC</span><span><b>Dra. Priscyla Costa</b><span>Psicologia Clínica · Coimbra</span></span></a>
+<button class="menu-btn" id="menuBtn" aria-label="Abrir menu">☰ Menu</button>
+<nav id="mainNav">
+<a href="#areas">Áreas</a>
+<a href="#sobre">Sobre</a>
+<a href="#como-funciona">Como funciona</a>
+<a href="#perguntas">Perguntas</a>
+<a href="#contactos">Contactos</a>
+</nav>
+<a class="btn" href="https://wa.me/351965023151?text=Ol%C3%A1%2C%20Dra.%20Priscyla%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>WhatsApp</a>
+</div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+<div class="wrap hero-grid">
+<div>
+<p class="eyebrow">Psicologia Clínica e da Saúde · Coimbra</p>
+<h1>Cuidar da mente com <em>rigor</em> e com a sua história no centro.</h1>
+<p class="sub">Terapia cognitivo-comportamental, online e presencial em Coimbra.</p>
+<p>A Dra. Priscyla Costa acompanha adultos em momentos de ansiedade, depressão, luto, adaptação a um novo país e impacto emocional da discriminação. Um espaço de escuta onde a sua história é levada a sério, sem reduzir a pessoa a um diagnóstico.</p>
+<div class="cta-row">
+<a class="btn" href="https://wa.me/351965023151?text=Ol%C3%A1%2C%20Dra.%20Priscyla%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>Marcar consulta no WhatsApp</a>
+<a class="btn ghost" href="#areas">Ver áreas de acompanhamento</a>
+</div>
+<p class="micro">Resposta direta da Dra. Priscyla, sem intermediários.</p>
+<div class="pills">
+<span class="pill"><b>OPP</b> 028897</span>
+<span class="pill"><b>Online</b> e presencial em Coimbra</span>
+<span class="pill">Aderente ao <b>Cheque Cuida-te</b></span>
+</div>
+</div>
+<div class="hero-card">
+<p class="q">“Não reduzir a pessoa a um diagnóstico não significa ignorar aquilo que a feriu.”</p>
+<p class="who">Dra. Priscyla Costa</p>
+<div class="rule"></div>
+<p>Psicóloga clínica e da saúde, com mestrado em Psicologia Clínica e especialização em Terapias Cognitivo-Comportamentais. A frequentar o doutoramento na Universidade de Coimbra.</p>
+</div>
+</div>
+</section>
+
+<div class="quote-band">
+<div class="wrap">
+<blockquote>“Racismo não é um diagnóstico. Mas a exposição repetida à discriminação pode produzir sofrimento.”</blockquote>
+<cite>Dra. Priscyla Costa</cite>
+</div>
+</div>
+
+<section class="dor">
+<div class="wrap">
+<div class="head">
+<p class="eyebrow">Quando procurar apoio</p>
+<h2>Há dores que pedem um lugar para serem <em>ditas</em>.</h2>
+<p class="lead">Nem toda a pergunta encontra uma resposta simples. Mas algumas perguntas merecem ser acompanhadas por muito tempo, com método e com respeito pela sua história.</p>
+</div>
+<div class="cards3">
+<div class="card"><p class="n">01</p><h3>Ansiedade e exaustão</h3><p>Hipervigilância, raiva, dificuldades de confiança e sensação de insegurança que se repetem e pesam no dia a dia.</p></div>
+<div class="card"><p class="n">02</p><h3>Longe de casa</h3><p>Adaptação a um novo país ou contexto, solidão, isolamento e sensação de não pertencimento, tão comuns em quem emigra.</p></div>
+<div class="card"><p class="n">03</p><h3>Feridas que ficam</h3><p>Luto, separações, mudanças difíceis e o impacto emocional da discriminação e da violência doméstica.</p></div>
+</div>
+</div>
+</section>
+
+<section class="areas" id="areas">
+<div class="wrap">
+<div class="head">
+<p class="eyebrow">Áreas de acompanhamento</p>
+<h2>Em que situações pode <em>ajudar</em>?</h2>
+<p class="lead">Acompanhamento psicológico de adultos, com base na terapia cognitivo-comportamental e atenção ao contexto de vida de cada pessoa.</p>
+</div>
+<div class="area"><p class="num">01</p><div><h3>Ansiedade, stress e sofrimento emocional</h3><p>Preocupação constante, tensão, exaustão e reações que não acontecem da mesma forma em todas as pessoas. História, apoio, frequência e contexto também influenciam os seus efeitos.</p></div></div>
+<div class="area"><p class="num">02</p><div><h3>Depressão</h3><p>Tristeza persistente, perda de energia e de interesse, e a dificuldade de retomar o ritmo da vida. Um acompanhamento com objetivos claros e revisão contínua do caminho.</p></div></div>
+<div class="area"><p class="num">03</p><div><h3>Racismo, discriminação e impacto emocional</h3><p>O stress de viver como minoria e a exposição repetida à discriminação podem produzir sofrimento real. Um espaço onde esse impacto é reconhecido e trabalhado, sem ser minimizado.</p></div></div>
+<div class="area"><p class="num">04</p><div><h3>Adaptação a um novo país ou contexto</h3><p>Para pessoas afrodescendentes e imigrantes que reconstroem a vida longe das suas referências: solidão, isolamento, não pertencimento e decisões de transição importantes.</p></div></div>
+<div class="area"><p class="num">05</p><div><h3>Violência doméstica</h3><p>Apoio psicológico para quem vive ou viveu violência em casa, com segurança, sigilo e respeito pelo seu ritmo em cada etapa do processo.</p></div></div>
+<div class="area"><p class="num">06</p><div><h3>Luto, separações e relações</h3><p>Perdas, separações, mudanças difíceis e dificuldades familiares ou relacionais que pedem elaboração e novos limites.</p></div></div>
+<div class="alert">
+<p><strong>Cheque Cuida-te:</strong> a Dra. Priscyla é psicóloga aderente ao programa, que facilita o acesso de jovens dos 12 aos 35 anos a acompanhamento psicológico. Cuidar cedo também é prevenção.</p>
+<a class="btn" href="https://wa.me/351965023151?text=Ol%C3%A1%2C%20Dra.%20Priscyla%2C%20tudo%20bem%3F%20Tenho%20c%C3%B3digos%20do%20Cheque%20Cuida-te%20e%20gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener">Falar no WhatsApp</a>
+</div>
+</div>
+</section>
+
+<section class="sobre" id="sobre">
+<div class="wrap sobre-grid">
+<div class="arch"><img src="foto-priscyla.svg" alt="Dra. Priscyla Costa, psicóloga clínica em Coimbra" width="720" height="960"></div>
+<div>
+<p class="eyebrow">Sobre a psicóloga</p>
+<h2>Uma psicóloga que estuda, investiga e <em>escuta</em>.</h2>
+<p>A Dra. Priscyla Costa é psicóloga clínica e da saúde, com mestrado em Psicologia Clínica e especialização em Terapias Cognitivo-Comportamentais pelo Instituto Superior Miguel Torga, em Coimbra. Desde setembro de 2026 frequenta o doutoramento na Universidade de Coimbra.</p>
+<p>Atende online e presencialmente em Coimbra, incluindo na clínica Ana Marques. O seu trabalho junta rigor científico e atenção à história de cada pessoa: rever hipóteses, reconhecer os limites das evidências e acompanhar as perguntas que ainda não foram suficientemente respondidas.</p>
+<ul class="checks">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="#0E5A5E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" fill="#DDF0E9" stroke="none"/><path d="m8 12.5 2.6 2.6L16 9.5"/></svg>Cédula profissional OPP 028897</li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="#0E5A5E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" fill="#DDF0E9" stroke="none"/><path d="m8 12.5 2.6 2.6L16 9.5"/></svg>Especialização em Terapias Cognitivo-Comportamentais</li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="#0E5A5E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" fill="#DDF0E9" stroke="none"/><path d="m8 12.5 2.6 2.6L16 9.5"/></svg>Doutoramento em curso na Universidade de Coimbra</li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="#0E5A5E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" fill="#DDF0E9" stroke="none"/><path d="m8 12.5 2.6 2.6L16 9.5"/></svg>Consultas online e presenciais em Coimbra</li>
+</ul>
+<a class="btn" href="https://wa.me/351965023151?text=Ol%C3%A1%2C%20Dra.%20Priscyla%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener">Marcar consulta no WhatsApp</a>
+</div>
+</div>
+</section>
+
+<section class="dif">
+<div class="wrap">
+<div class="head">
+<p class="eyebrow">Diferenciais</p>
+<h2>Porquê este <em>acompanhamento</em>?</h2>
+<p class="lead">Método, contexto e proximidade, sem promessas vazias.</p>
+</div>
+<div class="cards4">
+<div class="card"><p class="n">01</p><h3>Base científica</h3><p>Terapia cognitivo-comportamental com formação especializada e investigação em curso no doutoramento. Perguntas acompanhadas com método, não com receitas prontas.</p></div>
+<div class="card"><p class="n">02</p><h3>Olhar para o contexto</h3><p>A sua história, a sua origem e o que viveu contam. O impacto da discriminação e da migração é reconhecido como parte do sofrimento, não como detalhe.</p></div>
+<div class="card"><p class="n">03</p><h3>Online e presencial</h3><p>Consultas online, onde quer que esteja, e presenciais em Coimbra. O formato adapta-se à sua vida, sem perder continuidade.</p></div>
+<div class="card"><p class="n">04</p><h3>Cheque Cuida-te</h3><p>Psicóloga aderente ao programa para jovens dos 12 aos 35 anos, com consultas de avaliação e intervenção breve ao abrigo dos códigos.</p></div>
+</div>
+</div>
+</section>
+
+<section class="steps" id="como-funciona">
+<div class="wrap">
+<div class="head">
+<p class="eyebrow">Como funciona</p>
+<h2>Três passos até à primeira <em>consulta</em>.</h2>
+<p class="lead">Simples e direto, pelo WhatsApp.</p>
+</div>
+<div class="cards3">
+<div class="card"><p class="n">Passo 1</p><h3>Envie uma mensagem</h3><p>Toque num botão de WhatsApp desta página ou preencha o formulário de contactos. A mensagem chega já organizada à Dra. Priscyla.</p></div>
+<div class="card"><p class="n">Passo 2</p><h3>Combine o formato</h3><p>Online ou presencial em Coimbra. Se tiver códigos do Cheque Cuida-te, indique na mensagem para confirmar o enquadramento.</p></div>
+<div class="card"><p class="n">Passo 3</p><h3>Comece o acompanhamento</h3><p>Na primeira consulta definem-se objetivos e o plano de trabalho, ao seu ritmo e com revisão contínua do caminho.</p></div>
+</div>
+</div>
+</section>
+
+<section class="faq" id="perguntas">
+<div class="wrap">
+<div class="head">
+<p class="eyebrow">Perguntas frequentes</p>
+<h2>Dúvidas <em>comuns</em>.</h2>
+</div>
+<div class="faq-item"><button class="faq-q" type="button">As consultas são online ou presenciais?<span class="chev">+</span></button><div class="faq-a">As duas modalidades estão disponíveis: online, onde quer que esteja, e presencial em Coimbra, incluindo na clínica Ana Marques. Combine o formato que preferir pelo WhatsApp.</div></div>
+<div class="faq-item"><button class="faq-q" type="button">Como funciona o Cheque Cuida-te?<span class="chev">+</span></button><div class="faq-a">É uma medida do Programa Cuida-te, do IPDJ, que facilita o acesso de jovens dos 12 aos 35 anos a acompanhamento psicológico. A Dra. Priscyla é psicóloga aderente. Se já tem os códigos, envie uma mensagem pelo WhatsApp para confirmar e marcar. Até aos 18 anos é necessária autorização do representante legal.</div></div>
+<div class="faq-item"><button class="faq-q" type="button">Que abordagem terapêutica é utilizada?<span class="chev">+</span></button><div class="faq-a">Terapia cognitivo-comportamental, com atenção à história e ao contexto de cada pessoa. O trabalho junta rigor científico e escuta: rever hipóteses, reconhecer limites e acompanhar as perguntas importantes por muito tempo, quando é preciso.</div></div>
+<div class="faq-item"><button class="faq-q" type="button">Acompanha pessoas imigrantes e afrodescendentes?<span class="chev">+</span></button><div class="faq-a">Sim. Parte do trabalho é dedicada ao impacto emocional do racismo e da discriminação, à adaptação a um novo país e às questões de pertencimento de pessoas afrodescendentes e imigrantes.</div></div>
+<div class="faq-item"><button class="faq-q" type="button">Como marco a primeira consulta?<span class="chev">+</span></button><div class="faq-a">Pelo WhatsApp, através de qualquer botão desta página, ou pelo formulário de contactos, que prepara a mensagem com o seu nome e o assunto. A resposta é direta da Dra. Priscyla.</div></div>
+</div>
+</section>
+
+<section class="contactos" id="contactos">
+<div class="wrap contactos-grid">
+<div>
+<p class="eyebrow">Contactos</p>
+<h2>Fale com a Dra. <em>Priscyla</em>.</h2>
+<p class="lead">Envie uma mensagem e combine a sua consulta online ou presencial em Coimbra.</p>
+<div class="cinfo">
+<div><b>WhatsApp e telemóvel</b><span><a href="https://wa.me/351965023151?text=Ol%C3%A1%2C%20Dra.%20Priscyla%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener">+351 965 023 151</a></span></div>
+<div><b>Instagram</b><span><a href="https://www.instagram.com/psipriscylacosta" target="_blank" rel="noopener">@psipriscylacosta</a></span></div>
+<div><b>Local de atendimento</b><span>Online e presencial em Coimbra</span></div>
+<div><b>Cédula profissional</b><span>OPP 028897</span></div>
+</div>
+</div>
+<form id="waForm">
+<h3>Pedir marcação</h3>
+<p>Preencha e a mensagem abre pronta no WhatsApp da Dra. Priscyla.</p>
+<label for="nome">O seu nome</label>
+<input id="nome" type="text" placeholder="Como se chama?" autocomplete="name">
+<label for="assunto">Assunto</label>
+<select id="assunto">
+<option>Ansiedade e stress</option>
+<option>Depressão</option>
+<option>Racismo e discriminação</option>
+<option>Adaptação a um novo país</option>
+<option>Violência doméstica</option>
+<option>Luto e separações</option>
+<option>Cheque Cuida-te</option>
+<option>Outro assunto</option>
+</select>
+<button class="btn" type="submit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>Enviar pelo WhatsApp</button>
+</form>
+</div>
+</section>
+
+<section class="final">
+<div class="wrap">
+<h2>O primeiro passo é <em>falar</em>.</h2>
+<p>Se algo pesa há demasiado tempo, não precisa de carregar sozinho. Envie uma mensagem e combine a sua primeira consulta.</p>
+<a class="btn" href="https://wa.me/351965023151?text=Ol%C3%A1%2C%20Dra.%20Priscyla%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>Fale comigo no WhatsApp</a>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div><b>Dra. Priscyla Costa</b><br>Psicologia Clínica e da Saúde · OPP 028897</div>
+<div>Online e presencial em Coimbra<br>WhatsApp +351 965 023 151 · @psipriscylacosta</div>
+<div>Desenvolvido especialmente para Dra. Priscyla Costa · Lume Sites</div>
+</div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/351965023151?text=Ol%C3%A1%2C%20Dra.%20Priscyla%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></a>
+
+<script>
+var menuBtn=document.getElementById('menuBtn');
+var mainNav=document.getElementById('mainNav');
+menuBtn.addEventListener('click',function(){mainNav.classList.toggle('open');});
+mainNav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){mainNav.classList.remove('open');});});
+document.querySelectorAll('.faq-q').forEach(function(btn){
+btn.addEventListener('click',function(){
+var item=btn.parentElement;
+var wasOpen=item.classList.contains('open');
+document.querySelectorAll('.faq-item.open').forEach(function(i){i.classList.remove('open');});
+if(!wasOpen){item.classList.add('open');}
+});
+});
+document.getElementById('waForm').addEventListener('submit',function(e){
+e.preventDefault();
+var nome=document.getElementById('nome').value.trim();
+var assunto=document.getElementById('assunto').value;
+var msg='Olá, Dra. Priscyla, tudo bem?';
+if(nome){msg+=' O meu nome é '+nome+'.';}
+msg+=' Assunto: '+assunto+'. Gostaria de marcar uma consulta.';
+window.open('https://wa.me/351965023151?text='+encodeURIComponent(msg),'_blank');
+});
+</script>
+</body>
+</html>
